@@ -23,7 +23,7 @@ Zichen Chen, Zhen Tan, Mohit Bansal, Yu Kong.
 _Under review._
 
 [**Paper**](https://arxiv.org/abs/2511.17384) ·
-[**Project**](https://anhdao69.github.io/IndustryNav_website)
+[**Project**](https://jackyfl.github.io/IndustryNav_project_page/)
 
 </div>
 </div>
@@ -35,7 +35,7 @@ _Under review._
 Yifan Li\*, Yuhang Chen\*, **Anh Dao\***, Lichi Li, Zhongyi Cai, Zhen Tan, Tianlong Chen, Yu Kong
 
 [**Paper**](https://arxiv.org/abs/2505.20640) ·
-[**Project**](https://johnx69.github.io/IndustryEQA/) ·
+[**Project**](https://jackyfl.github.io/IndustryEQA_project_page/) ·
 [**Benchmark**](https://huggingface.co/datasets/IndustryEQA/IndustryEQA) ·
 [**Code**](https://github.com/JackYFL/IndustryEQA)
 
@@ -74,7 +74,7 @@ Yifan Li, **Anh Dao**, Wentao Bao, Zhen Tan, Tianlong Chen, Huan Liu, Yu Kong
 _Under review._
 
 [**Paper**](https://arxiv.org/abs/2404.05052) ·
-[**Project**](https://anhdao69.github.io/FABA/) ·
+[**Project**](https://jackyfl.github.io/FABA_project_page/) ·
 [**Code**](https://github.com/JackYFL/EmoLA)
 
 </div>
