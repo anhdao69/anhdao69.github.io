@@ -69,7 +69,7 @@ PAPERS = [
          title="Generalizing Agentic Robotics via Multi-Teacher On-Policy Distillation",
          authors=["Xinxin Liu", "Anh Dao", "Wenrui Bao", "Rafid Ahmed", "Bingxin Xu", "Ming Li", "Chen Chen", "Yuzhang Shang"],
          tldr="Robo-MOPD distills frozen domain specialists into one 9B agentic robot planner on its own closed-loop rollouts: 58.9% average success on LIBERO-PRO and RoboCasa365, above weight merging, specialist SFT and multi-domain online RL.",
-         links=[("arXiv", "https://arxiv.org/abs/2611.30997")],
+         links=[("arXiv", "https://arxiv.org/abs/2611.30997"), ("code", "https://github.com/xinxinliu-ai/AgenticRoboRL")],
          bib=("article", "liu2026robomopd", "journal", "arXiv preprint arXiv:2611.30997")),
     dict(year=2026, key="humanoidvln", part="legs", status="accepted", venue="Humanoids 2026",
          title="HumanoidVLN: A Physics-Grounded Simulator and Benchmark for Vision-Language Navigation Across Diverse Humanoid Embodiments",
